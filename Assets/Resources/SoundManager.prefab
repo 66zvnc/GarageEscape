@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &34874445142469702
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7741585231473547836}
+  - component: {fileID: 536003333442358789}
+  m_Layer: 0
+  m_Name: SoundManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7741585231473547836
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 34874445142469702}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.62439, y: -0.73369, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &536003333442358789
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 34874445142469702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e6d4a6bffa4b46de8db0540a15c702d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sounds:
+  - name: Crash
+    clip: {fileID: 8300000, guid: fa135ecc0a0b24f71b4d2122b498457a, type: 3}
+    volume: 0.28
+    pitch: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: Whoosh
+    clip: {fileID: 8300000, guid: 96afa1849afb54cccac7c800161c2b26, type: 3}
+    volume: 0.02
+    pitch: 3
+    loop: 0
+    source: {fileID: 0}
+  - name: Splat
+    clip: {fileID: 8300000, guid: bc6e9fab3e9c84ba2a07ca8c0751601a, type: 3}
+    volume: 0.74
+    pitch: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: Click
+    clip: {fileID: 8300000, guid: 35d42b15d7cba4cfaac070f79b4962f8, type: 3}
+    volume: 0.3
+    pitch: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: Collect
+    clip: {fileID: 8300000, guid: 274242c8bc7ad477f82d35f5b5332057, type: 3}
+    volume: 0.3
+    pitch: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: Skid
+    clip: {fileID: 8300000, guid: ccd1659f5ad734cab86ad92053ece348, type: 3}
+    volume: 0.09
+    pitch: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: Earthquake
+    clip: {fileID: 8300000, guid: e93208e412b154cb99ee2bbc36b1b20b, type: 3}
+    volume: 0.44
+    pitch: 1
+    loop: 0
+    source: {fileID: 0}
+  - name: TrainHorn
+    clip: {fileID: 8300000, guid: 5dd664321b7574242b02e50979e4e6e1, type: 3}
+    volume: 0.15
+    pitch: 1
+    loop: 0
+    source: {fileID: 0}

@@ -1,0 +1,74 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uilds/
+/Logs/
+/MemoryCaptures/
+/*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.gz
+*.pdb
+*.unity
+
+# Visual Studio / Rider generated files
+.vscode/
+.idea/
+
+# Mac/OSX generated files
+.DS_Store
+.Trashes
+*.swp
+
+# Unity Package Manager (UPM) cache/state
+Packages/manifest.json.meta # Unity auto-generates this, so ignoring
+Packages/lockedPackages.json # New in 2021.2+, contains cached package versions
+
+# Custom/Build specific files you may want to ignore
+/Assets/StreamingAssets/
+# If you have specific folders you always want to ignore during builds
+# /Build/
+
+# Local history (for asset serialization if you use that for specific files)
+# The 'meta' files associated with any asset/folder in the ignored paths should also be ignored
+/[Ll]ibrary/*.meta
+/[Tt]emp/*.meta
+/[Oo]bj/*.meta
+/[Bb]uilds/*.meta
+
+# User-specific settings that aren't critical for team development
+# (can cause merge conflicts if multiple users have different editor layouts)
+/UserSettings/Layouts/
+/UserSettings/Editor/Layouts/
+
+# Automatically-generated packages related to Burst/DOTS, which often conflict
+# or are too large. Unity re-generates these on first open.
+/DOTSRuntime/
+
+# Unity-related external files for things like Burst or some Asset Store assets
+External_Plugins/
+
+# ReSharper / Code Inspection files (if used in project outside Unity context)
+*.DotSettings
+*.DotSettings.user
+
+# TextMeshPro
+# Generated resources that are very common to cause issues/merge conflicts
+/Assets/TextMesh Pro/
+
+# Some older editor-generated files that might pop up
+*.unitypackage
+# Also generated cache if you're importing certain file types
+# /<CacheName>/ # E.g. SubstanceCache or other plugin caches
+
+# Crash reports
+*.crash
+
+# Other miscellaneous commonly ignored files for development
+.editorconfig
